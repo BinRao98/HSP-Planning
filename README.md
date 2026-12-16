@@ -73,7 +73,7 @@ A successful run writes simulation logs and aggregated metric files below
 video.
 
 <video controls width="640">
-  <source src="assets/hsp_planning_example.mp4" type="video/mp4">
+  <source src="https://raw.githubusercontent.com/BinRao98/HSP-Planning/master/assets/hsp_planning_example.mp4" type="video/mp4">
 </video>
 
 On a desktop with an NVIDIA GPU, environment installation typically takes
