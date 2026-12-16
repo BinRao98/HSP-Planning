@@ -89,7 +89,7 @@ For a small smoke test, use the official mini split with `FILTER=mini_demo_scena
 
 ## Checkpoint
 
-Download: `<CHECKPOINT_DOWNLOAD_URL>`
+Download: [hsp_inference.ckpt](https://huggingface.co/datasets/abin1234/HSP/resolve/main/hsp_inference.ckpt)
 
 ## License and citation
 
