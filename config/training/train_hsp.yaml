@@ -1,0 +1,13 @@
+# @package _global_
+job_name: hsp
+py_func: train
+objective_aggregate_mode: mean
+
+defaults:
+        - override /data_augmentation:
+                  - hsp_scenario_generator
+        - override /splitter: nuplan
+        - override /model: hsp_model
+        - override /scenario_filter: training_scenarios_1M
+        - override /custom_trainer: hsp_trainer
+        - override /lightning: custom_lightning
