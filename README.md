@@ -51,6 +51,32 @@ The released code was checked on Ubuntu 20.04 under WSL2 with Python 3.9.21,
 PyTorch 1.12.1+cu116, PyTorch Lightning 2.0.1, and the nuPlan devkit commit
 listed above.
 
+## Demo
+
+Download the official nuPlan [mini split](https://www.nuscenes.org/nuplan#download)
+and follow the dataset license terms. The dataset is not redistributed in this
+repository.
+
+After installing the environment and setting the dataset paths, download the
+checkpoint and run the one-scenario demo.
+
+```bash
+mkdir -p checkpoints
+wget -O checkpoints/hsp_inference.ckpt \
+  https://huggingface.co/datasets/abin1234/HSP/resolve/main/hsp_inference.ckpt
+CKPT_ROOT="$PWD/checkpoints" CKPT_N=hsp_inference \
+  BUILDER=nuplan_challenge FILTER=mini_demo_scenario bash sim_hsp.sh
+```
+
+A successful run writes simulation logs and aggregated metric files below
+`NUPLAN_EXP_ROOT`. The repository also includes a qualitative [planning
+rollout video](assets/hsp_planning_example.mp4).
+
+On a desktop with an NVIDIA GPU, environment installation typically takes
+30–60 minutes, excluding dataset downloads and feature-cache generation. The
+one-scenario demo typically takes 5–10 minutes after the environment and data
+are ready. Actual times depend on the network connection and hardware.
+
 ## Feature cache
 
 The feature cache is derived from the downloaded nuPlan database and map files. It is intentionally excluded from the repository because it can be very large. Generate it once before training.
