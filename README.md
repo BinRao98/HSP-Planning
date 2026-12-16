@@ -72,9 +72,7 @@ A successful run writes simulation logs and aggregated metric files below
 `NUPLAN_EXP_ROOT`. The repository also includes a qualitative planning rollout
 video.
 
-<video controls width="640">
-  <source src="https://raw.githubusercontent.com/BinRao98/HSP-Planning/master/assets/hsp_planning_example.mp4" type="video/mp4">
-</video>
+<video src="https://raw.githubusercontent.com/BinRao98/HSP-Planning/master/assets/hsp_planning_example.mp4" controls width="640"></video>
 
 On a desktop with an NVIDIA GPU, environment installation typically takes
 30–60 minutes, excluding dataset downloads and feature-cache generation. The
