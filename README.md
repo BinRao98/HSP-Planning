@@ -69,8 +69,7 @@ CKPT_ROOT="$PWD/checkpoints" CKPT_N=hsp_inference \
 ```
 
 A successful run writes simulation logs and aggregated metric files below
-`NUPLAN_EXP_ROOT`. The repository also includes a qualitative planning rollout
-video.
+`NUPLAN_EXP_ROOT`. 
 
 <video src="https://raw.githubusercontent.com/BinRao98/HSP-Planning/master/assets/hsp_planning_example.mp4" controls width="640"></video>
 
