@@ -69,8 +69,12 @@ CKPT_ROOT="$PWD/checkpoints" CKPT_N=hsp_inference \
 ```
 
 A successful run writes simulation logs and aggregated metric files below
-`NUPLAN_EXP_ROOT`. The repository also includes a qualitative [planning
-rollout video](assets/hsp_planning_example.mp4).
+`NUPLAN_EXP_ROOT`. The repository also includes a qualitative planning rollout
+video.
+
+<video controls width="640">
+  <source src="assets/hsp_planning_example.mp4" type="video/mp4">
+</video>
 
 On a desktop with an NVIDIA GPU, environment installation typically takes
 30–60 minutes, excluding dataset downloads and feature-cache generation. The
